@@ -9,9 +9,9 @@ affiliation: "[Researcher] · [阿里巴巴集团]"
 
 # 每行以「-」开头的部分是一条记录。新增时复制一条，保留缩进。
 research:
-  - title: "[研究方向一]"
+  - title: "[大模型应用]"
     description: "用一两句话说明你在研究什么问题，以及为什么这个问题值得研究。"
-  - title: "[研究方向二]"
+  - title: "[因果推断]"
     description: "介绍你常用的方法、关注的应用场景，或正在探索的新问题。"
 
 works:
