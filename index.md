@@ -10,14 +10,14 @@ affiliation: "[Researcher] · [阿里巴巴集团]"
 # 每行以「-」开头的部分是一条记录。新增时复制一条，保留缩进。
 research:
   - title: "[大模型应用]"
-    description: "主要聚焦在大模型在用户投资、商业化领域的应用。"
+    description: "大模型在用户投资、商业化领域的应用。"
   - title: "[因果推断]"
-    description: "主要聚焦在因果推断的落地应用。"
+    description: "因果表征分离、因果纠偏。"
 
 works:
   - type: "论文"
-    title: "[代表论文标题]"
-    description: "[作者] · [会议或期刊，年份]"
+    title: "[Causal Disentangled Representation Learning for Unbiased Treatment Effect Estimation]"
+    description: "[Hui Meng] · [IEEE BIG DATA 2025]"
     # 有网页链接时，可去掉下一行开头的 # 并填入公开的 https 网址。
     # url: ""
   - type: "项目"
